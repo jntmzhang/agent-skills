@@ -1,0 +1,4 @@
+interface:
+  display_name: "任务交接"
+  short_description: "在项目中保存进度，让另一位智能体核对改动后接手未完成的任务"
+  default_prompt: "请用 $handoff 接手当前项目的任务，核对最新进度后继续执行。"
